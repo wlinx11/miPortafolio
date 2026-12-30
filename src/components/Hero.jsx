@@ -1,10 +1,8 @@
 "use client";
 
 import { HERO_CONTENTS } from "../constants";
-import profilePic from "../assets/yoinvertido.jpg";
 import { motion } from "framer-motion";
-import hero1 from "../assets/hero1.jpg";
-import hero2 from "../assets/hero2.jpg";
+import yoBarba from "../assets/yoBarba.png";
 
 const container = (delay) => ({
   hidden: { x: -100, opacity: 0 },
@@ -31,7 +29,7 @@ function Hero({ language, darkMode }) {
                 animate="visible"
                 className="pb-7 text-4xl font-thin tracking-tight lg:mt-16 lg:text-6xl"
               >
-                {language === "es" ? "Hola, yo soy" : "Hello, I am"}
+                {language === "es" ? "¡Hola! yo soy" : "Hi! I am"}
               </motion.h1>
               <motion.h1
                 variants={container(0)}
@@ -49,8 +47,8 @@ function Hero({ language, darkMode }) {
                   className="bg-gradient-to-r from-pink-300 via-purple-500 to-indigo-400 bg-clip-text text-3xl tracking-tight text-transparent"
                 >
                   {language === "es"
-                    ? "Desarrollador FrontEnd"
-                    : "Frontend Developer"}
+                    ? "Ingeniero en sistemas"
+                    : "Systems engineer"}
                 </motion.span>
                 <motion.div
                   initial={{ opacity: 0, scale: 0.8 }}
@@ -111,9 +109,9 @@ function Hero({ language, darkMode }) {
                 initial={{ x: 100, opacity: 0 }}
                 animate={{ x: 0, opacity: 1 }}
                 transition={{ duration: 0.5, delay: 0.6 }}
-                src={hero1}
+                src={yoBarba}
                 alt="Roboam Ismael"
-                className={`lg:m-8 ${
+                className={`w-full max-w-[320px] object-contain lg:m-8 lg:max-w-md ${
                   darkMode === "dark"
                     ? "border-2 border-violet-900"
                     : "border-4 border-violet-900"

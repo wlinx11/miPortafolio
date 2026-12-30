@@ -78,7 +78,7 @@ const App = () => {
       </div>
 
       {/* Contenedor principal */}
-      <div className="container mx-auto px-8">
+      <div className="mx-auto w-full max-w-7xl px-3 sm:px-5 lg:px-6">
         <Navbar
           language={language}
           toggleLanguage={toggleLanguage}

@@ -11,29 +11,33 @@ import sandar5 from "../assets/projects/sandar5.jpg";
 import notaria641 from "../assets/projects/notaria641.jpg";
 import notaria642 from "../assets/projects/notaria642.jpg";
 import notaria643 from "../assets/projects/notaria643.jpg";
-import harmanLogo from "../assets/experience/harmanLogo.png";
-import scorecardExcel from "../assets/experience/scorecardExcel.jpg";
-import scorecardPowerBI from "../assets/experience/scorecardPowerBI.jpg";
-import OTDStandard from "../assets/experience/OTDStandard.jpg";
-import automatizacionSAP from "../assets/experience/automatizacionSAP.jpg";
-import controlDeIntervenciones from "../assets/experience/controlDeIntervenciones.jpg";
+import harmanLogo from "../assets/experience/harman/harmanLogo.png";
+import scorecardExcel from "../assets/experience/harman/scorecardExcel.jpg";
+import scorecardPowerBI from "../assets/experience/harman/scorecardPowerBI.jpg";
+import OTDStandard from "../assets/experience/harman/OTDStandard.jpg";
+import automatizacionSAP from "../assets/experience/harman/automatizacionSAP.jpg";
+import controlDeIntervenciones from "../assets/experience/harman/controlDeIntervenciones.jpg";
+import bambooLogo from "../assets/experience/bamboo/bambooLogo.png";
+import bambooResenias from "../assets/experience/bamboo/resenias.png";
+import bambooAutomatizacion from "../assets/experience/bamboo/automatizacion.png";
 
 export const HERO_CONTENTS = {
-  en: `I am a Junior Web Developer, soon to graduate as a Computer Systems Engineer from the Instituto Tecnológico de Morelia, with a specialization in Software Engineering.`,
+  en: `Systems engineer specializing in software engineering, with experience in business intelligence and process automation. Motivated to learn and master emerging technologies and computer science areas that drive the best development in the industry.`,
 
-  es: `Soy un Desarrollador Web Junior, próximo a titularme como Ingeniero en Sistemas Computacionales en el Instituto Tecnológico de Morelia, con especialidad en Ingeniería de Software.`,
+  es: `Ingeniero en sistemas con especialidad en Ingeniería de software, teniendo experiencia en la inteligencia de negocios y automatizacion de procesos, con motivación de aprender y dominar nuevas tecnologías emergentes y áreas de las ciencias de la computación que dirijan al mejor desarrollo de la industria.`,
 };
 
 export const ABOUT_TEXT = {
-  en: `My name is Roboam Ismael Rangel Ceja. I am 26 years old and I am about to graduate with a degree in Computer Systems Engineering from the Instituto Tecnológico de Morelia, after completing my professional residency at Harman Querétaro.
-Throughout my training, I have gained experience in software development, especially in frontend technologies such as React and Next.js.
+  en: `My name is Roboam Ismael Rangel Ceja. I am 27 years old and hold a degree in Computer Systems Engineering from the Instituto Tecnológico de Morelia.
 
-In addition to my passion for programming, I am eager to keep learning in areas such as business intelligence, video game development, data science, and application development. I have a good level of English and I stand out for my adaptability in teams and when facing complex challenges.`,
+Throughout my academic and professional experience, I have developed skills in process automation and data visualization to support better business intelligence and data-driven decision-making. I also have experience in software development, particularly in frontend technologies such as React and Next.js.
 
-  es: `Mi nombre es Roboam Ismael Rangel Ceja. Tengo 26 años y actualmente estoy por titularme como Ingeniero en Sistemas Computacionales en el Instituto Tecnológico de Morelia, tras realizar mis residencias profesionales en Harman Querétaro.
-A lo largo de mi formación, he adquirido experiencia en el desarrollo de software, especialmente en frontend con tecnologías como React y Next.js.
+I am interested in continuing to learn and grow professionally in areas such as data analysis, embedded programming, and application development. I have a good level of English and stand out for my adaptability, teamwork, and ability to tackle complex challenges.`,
 
-Además de mi pasión por la programación, me interesa seguir aprendiendo en áreas como inteligencia de negocios, desarrollo de videojuegos, ciencia de datos y desarrollo de aplicaciones. Tengo un buen nivel de inglés y me destaco por mi capacidad de adaptación en equipos y al enfrentar retos complejos.`,
+  es: `Mi nombre es Roboam Ismael Rangel Ceja. Tengo 27 años y soy titulado como Ingeniero en Sistemas Computacionales en el Instituto Tecnológico de Morelia.
+A lo largo de mi formación, he adquirido experiencia en la automatizacion de procesos y representacion de datos para mejor inteligencia de negocios. Tambien cuento con experiencia en el desarrollo de software, especialmente en frontend con tecnologías como React y Next.js.
+
+Me interesa seguir aprendiendo y formandome en áreas como analisis de datos, programacion embebida y desarrollo de aplicaciones. Tengo un buen nivel de inglés y me destaco por mi capacidad de adaptación en equipos y al enfrentar retos complejos.`,
 };
 
 export const PROJECTS = [
@@ -104,12 +108,12 @@ export const PROJECTS = [
 ];
 
 export const CONTACT = {
-  address:{ 
-    en: "Morelia, Michoacán (availability for relocation)",
-    es: "Morelia, Michoacán (disponibilidad para reubicación)"
+  address: {
+    en: "Querétaro, Querétaro (open to relocation to Morelia, Michoacán)",
+    es: "Querétaro, Querétaro (disponibilidad para reubicación a Morelia, Michoacán)"
   },
   phoneNo: "443-238-1825 (WhatsApp)",
-  email: "wlinx11@gmail.com",
+  email: "roboamismael@gmail.com",
 };
 
 export const EXPERIENCES = [
@@ -126,5 +130,19 @@ export const EXPERIENCES = [
     },
     technologies: ["Excel", "Visual Basic for Applications", "PowerBI", "SAP ERP"],
     images: [harmanLogo, scorecardExcel, scorecardPowerBI, automatizacionSAP, controlDeIntervenciones, OTDStandard],
+  },
+  {
+    company: "Bamboo rentas vacacionales y ejecutivas",
+    role: {
+      en: "Automation and business intelligence specialist",
+      es: "Especialista en automatizacion e inteligencia de negocios",
+    },
+    period: "2026-actual",
+    description: {
+      en: "Served as IT lead for the company. Continuous implementation of automations for team processes, especially finance, using Sheets, Apps Scripts and JavaScript.",
+      es: "Líder de TI de la empresa. Implementé automatizaciones continuas para los procesos de los equipos, especialmente finanzas, usando Sheets, Apps Scripts y JavaScript."
+    },
+    technologies: ["Google Sheets", "Google Apps Scripts", "JavaScript", "Guesty"],
+    images: [bambooLogo, bambooAutomatizacion, bambooResenias],
   },
 ];

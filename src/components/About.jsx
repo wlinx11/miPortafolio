@@ -1,16 +1,16 @@
 /* eslint-disable react/prop-types */
 import premiacion from "../assets/premiacion.jpg";
-import lego from "../assets/lego.jpg";
 import InglesGraduacion from "../assets/InglesGraduacion.jpg";
-import premiacionVivel from "../assets/premiacionVivel.jpg";
-import yo3 from "../assets/yo3.jpg";
+import yo4 from "../assets/yo4.jpeg";
 import { ABOUT_TEXT } from "../constants";
 import { motion } from "framer-motion";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
-import amigosHarman from "../assets/experience/amigosHarman.jpg";
-import cumpleañosHarman from "../assets/experience/cumpleañosHarman.jpg";
+import amigosHarman from "../assets/experience/harman/amigosHarman.jpg";
+import cumpleañosHarman from "../assets/experience/harman/cumpleañosHarman.jpg";
+import titulacion from "../assets/titulacion.jpeg";
+import titulacion2 from "../assets/titulacion2.jpeg";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const NextArrow = ({ onClick }) => (
@@ -77,13 +77,13 @@ const About = ({ language }) => {
             <div className="max-w-2xl mx-auto lg:mx-0">
               <Slider {...settings} className="about-slider">
                 {[
+                  { src: titulacion, alt: "Titulacion" },
                   { src: amigosHarman, alt: "Amigos Harman" },
-                  { src: yo3, alt: "Yo" },
+                  { src: yo4, alt: "Yo4" },
                   { src: premiacion, alt: "Premiación" },
-                  { src: lego, alt: "Premiacion lego" },
                   { src: cumpleañosHarman, alt: "Cumpleaños Harman" },
                   { src: InglesGraduacion, alt: "Ingles graduacion" },
-                  { src: premiacionVivel, alt: "Premiación vivel" },
+                  //{ src: premiacionVivel, alt: "Premiación vivel" },
                 ].map((img, index) => (
                   <div key={index} className="px-2">
                     {/* Use the native CSS aspect-ratio to create a stable frame and center images */}
