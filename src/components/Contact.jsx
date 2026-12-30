@@ -2,7 +2,7 @@ import { LinkedinPlain } from "devicons-react";
 import { CONTACT } from "../constants";
 import { motion } from "framer-motion";
 import { MapPin, Phone, Mail } from "lucide-react";
-import { FaLinkedin } from "react-icons/fa";
+import { FaInstagram } from "react-icons/fa";
 
 function Contact({ language }) {
   return (
@@ -77,6 +77,24 @@ function Contact({ language }) {
             <Mail className="w-5 h-5 text-neutral-400 flex-shrink-0" />
             <a className="text-base md:text-lg tracking-tight">
               {CONTACT.email}
+            </a>
+          </motion.div>
+
+          <motion.div
+            whileInView={{ opacity: 1, y: 0 }}
+            initial={{ opacity: 0, y: 20 }}
+            transition={{ duration: 0.6, delay: 0.3 }}
+            className="flex items-center gap-2"
+          >
+            <FaInstagram className="w-5 h-5 text-neutral-400 flex-shrink-0" />
+            <a
+              href="https://www.instagram.com/roboamrob/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-base md:text-lg border-b border-neutral-600 hover:border-white 
+    hover:text-neutral-900 dark:hover:text-neutral-200 transition-colors pb-0.5"
+            >
+              Instagram
             </a>
           </motion.div>
         </div>
